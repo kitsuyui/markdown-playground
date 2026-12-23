@@ -2,6 +2,22 @@
 
 Playground for Markdown linting with markdownlint, textlint, and typos.
 
+## What is configured
+
+This repository is a small sandbox for trying out Markdown lint rules. The
+sample documents are in `docs/`, and each tool reads its settings from a file in
+the repository root:
+
+| Tool | Configuration | Notes |
+| --- | --- | --- |
+| typos | `_typos.toml` | Spell check. Excludes `.git` and `node_modules`. |
+| markdownlint-cli2 | `.markdownlint-cli2.jsonc` | Dash lists, `---` rules, fenced code blocks with backticks. Line length and inline HTML are not checked. |
+| textlint | `.textlintrc.json` | Japanese spacing and technical writing presets, plus the `prh` rule. YAML front matter is skipped. |
+| prh | `prh.yml` | Unifies the spelling of `markdownlint` and `textlint`. |
+
+When you change a rule, edit the matching file above and run the lint command
+described below to see the effect on the sample documents.
+
 ## Commands
 
 Install the pinned local toolchain first so the package scripts and the `just`
