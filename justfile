@@ -8,6 +8,11 @@ lint:
     #!/bin/sh
     bun run lint:docs
 
+# Confirm each linter still detects the known violations in lint-fixtures/.
+lint-effectiveness:
+    #!/bin/sh
+    bun run lint:effectiveness
+
 format:
     #!/bin/sh
     bun run format:docs
