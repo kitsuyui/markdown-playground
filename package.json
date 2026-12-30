@@ -23,6 +23,7 @@
   "packageManager": "bun@1.3.11",
   "scripts": {
     "lint:docs": "typos docs && markdownlint-cli2 \"docs/**/*.md\" && textlint \"docs/**/*.md\"",
+    "lint:effectiveness": "sh scripts/check-lint-effectiveness.sh",
     "format:docs": "typos docs --write-changes && markdownlint-cli2 \"docs/**/*.md\" --fix && textlint \"docs/**/*.md\" --fix"
   }
 }
