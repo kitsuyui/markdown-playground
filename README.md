@@ -22,6 +22,11 @@ just lint
 just format
 ```
 
+## Sample documents
+
+The documents that the checks run against live in [`docs/`](docs/README.md),
+which describes each sample file.
+
 ## Development
 
 Install [lefthook](https://github.com/evilmartians/lefthook) and set up the Git hooks:
