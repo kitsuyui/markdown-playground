@@ -56,7 +56,14 @@ The hooks run the following recipes:
 - **pre-commit**: `just lint` — runs typos, markdownlint-cli2, and textlint against `docs/**/*.md`
 - **pre-push**: `just lint` — same checks before pushing
 
-CI still runs the full suite on every pull request and push to main.
+On every pull request and push to main, the `Docs Lint` workflow runs the same
+three checks as separate jobs:
+
+- **spellcheck**: typos against `docs`, through the shared reusable workflow
+- **docs-lint**: markdownlint-cli2 and textlint against `docs/**/*.md`
+
+The `docs-lint` job also runs `bun audit` for npm dependencies, which the local
+`just lint` recipe does not.
 
 ## Lint rule updates
 
